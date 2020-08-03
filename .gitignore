@@ -5,7 +5,6 @@
 /public/storage
 /storage/*.key
 /vendor
-.env
 .env.backup
 .phpunit.result.cache
 Homestead.json
@@ -15,3 +14,5 @@ yarn-error.log
 .vagrant
 Homestead.yaml
 Vagrantfile
+.env.example
+config.bat
